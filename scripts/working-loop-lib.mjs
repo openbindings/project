@@ -183,7 +183,7 @@ export function planWorkingLoop(loop, project) {
   }
 
   actions.push(`replace changed component SHAs in ${loop.candidate} with the resulting development-line heads`);
-  actions.push("run project validation, then the core exact-cohort workflow");
+  actions.push("run project validation, then the exact-cohort integration workflow");
   actions.push("run Elements and website extended validation without deploying either component");
   actions.push("repair only mechanically proven failures, then return to the SHA-update step");
   actions.push("apply non-semantic repository protection that does not select required reviews or checks");

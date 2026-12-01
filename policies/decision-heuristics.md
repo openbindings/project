@@ -5,7 +5,7 @@ Use them to explain a choice and its tradeoffs, not to replace judgment.
 
 ## 1. Two grounds of truth
 
-Start with Core and the upstream authority actually incorporated by the
+Start with OpenBindings and the upstream authority actually incorporated by the
 relevant specification, each within its own scope. Read the applicable text
 and cite what answers the question. Our earlier decisions are revisable
 precedent. Shipped behavior, reference implementations, examples, and tests

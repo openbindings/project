@@ -51,7 +51,7 @@ layers are:
 
 | Repository | Role | Project-cohort status |
 | --- | --- | --- |
-| `openbindings/spec` | Normative core and binding specifications | Required |
+| `openbindings/spec` | OpenBindings and normative binding specifications | Required |
 | `openbindings/interfaces` | Nonnormative shared contracts and profiles | Required |
 | `openbindings/sdk` | Canonical Rust SDK and TypeScript facade | Required Rust checks for candidates selecting it |
 | `openbindings/openbindings-go` | Legacy Go SDK; transitional consumers | Required during migration |
@@ -75,7 +75,7 @@ Runtime changes exercise the SDK/CLI consumers as well as the runtime itself.
 Reviewed static findings remain source-bound: raw reports are retained, and any
 unreviewed change or scanner failure blocks qualification. Passing this policy
 does not mean that the raw reports contain zero findings. Source selection does
-not publish a Go tag or npm package, and it does not add numerical rules to Core.
+not publish a Go tag or npm package, and it does not add numerical rules to OpenBindings.
 
 Project-wide authority repositories sit beside those cohort components:
 
