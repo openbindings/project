@@ -13,7 +13,7 @@ erase the project's existing layer boundaries.
 | Component properties, events, parts, and theme API | `openbindings/elements` | Supplies shared foundations; Elements owns its API |
 | Website teaching, editorial structure, and deployment | `openbindings/web` | Supplies brand and experience guidance; Web owns the publication |
 | CLI commands, flags, output contracts, and runtime behavior | `openbindings/ob` | Supplies voice and semantic presentation roles; `ob` owns terminal-native expression |
-| Verified cohorts and cross-repository integration | `openbindings/project` | Project records and verifies adoption; Design versions independently |
+| Cross-repository coordination | `openbindings/project` | Project coordinates adoption; Design versions independently |
 
 ## Rules for cross-layer language
 
