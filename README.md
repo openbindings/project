@@ -80,6 +80,8 @@ authority.
 
 The component development policy is in
 [`policies/development-loop.md`](policies/development-loop.md), the
+end-to-end adoption loop in
+[`policies/adoption-loop.md`](policies/adoption-loop.md), the
 change-impact and compatibility rules in
 [`policies/compatibility-policy.md`](policies/compatibility-policy.md), and
 component releases in [`policies/release-policy.md`](policies/release-policy.md).
