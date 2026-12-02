@@ -9,21 +9,6 @@ Before opening a pull request:
 npm test
 ```
 
-## Candidate updates
-
-- Update only `cohorts/<line>/next.json` while assembling a candidate.
-- Use full commit SHAs that are reachable from the named upstream repository.
-- Do not use branch names or abbreviated SHAs in a cohort.
-- Explain which component changed and why the affected integration lanes are
-  sufficient.
-
-## Verified cohorts
-
-Numbered cohort records are append-only. Never edit, rename, or remove an
-existing `<line>-rN.json`. Promotion requires a green complete cohort-mode run
-and maintainer approval as described in
-[`policies/release-policy.md`](policies/release-policy.md).
-
 ## Policy changes
 
 This repository has authority over project coordination only. Changes here may
@@ -39,25 +24,21 @@ Route a change to the repository that owns its subject:
 | --- | --- |
 | Normative language, schemas, and conformance rules | `openbindings/spec` |
 | Shared interface contracts and profiles | `openbindings/interfaces` |
-| Go implementation behavior and packages | `openbindings/openbindings-go` |
-| TypeScript implementation behavior and packages | `openbindings/openbindings-ts` |
+| Reference SDK behavior and packages | `openbindings/sdk` |
+| OpenAPI kind implementation | `openbindings/openapi` |
+| Standalone OpenAPI and AsyncAPI clients | `openbindings/openapi-client`, `openbindings/asyncapi-client` |
 | CLI and local runtime behavior | `openbindings/ob` |
-| UI packages | `openbindings/elements` |
 | Website content, projection, and deployment | `openbindings/web` |
-| Official brand, visual identity, UI content guidance, design tokens, and cross-surface experience | `openbindings/design` |
-| Cross-repository cohorts and integration workflows | `openbindings/project` |
+| Official brand, visual identity, UI content guidance, design tokens, and cross-surface experience | `openbindings/project` (`design/`) |
+| Cross-repository coordination policy and the repository catalog | `openbindings/project` |
 
 For a change spanning multiple owners, open or link the component issues and
 use an `openbindings/project` issue to coordinate the order and exact commits.
 The project repository records the decision but does not acquire the component
 repository's authority.
 
-`openbindings/design` is intentionally absent from release-cohort manifests.
-Its decisions are adopted and verified through consumer repositories, not by
-version-locking the Design repository to a specification cohort.
-
-Escalate an ambiguous ownership, compatibility, release-promotion, or
-governance decision to the project maintainer, Matthew Clevenger
+Escalate an ambiguous ownership, compatibility, release, or governance
+decision to the project maintainer, Matthew Clevenger
 ([`@clevengermatt`](https://github.com/clevengermatt)), before changing policy
 or merging across an authority boundary. Report sensitive matters through the
 private channel in [`SECURITY.md`](SECURITY.md), not a public issue.

@@ -37,7 +37,7 @@ It does not own:
 - website information architecture, teaching, or deployment
   (`openbindings/web`);
 - CLI commands, machine output, or runtime behavior (`openbindings/ob`);
-- cross-repository cohorts and integration policy (`openbindings/project`).
+- cross-repository coordination policy (`openbindings/project`).
 
 The detailed routing rules are in [docs/authority.md](docs/authority.md).
 
@@ -112,8 +112,8 @@ generated files, inaccessible color combinations, and accidental conversion
 of open visual references into closed requirements.
 
 Changes use trunk plus tags. Work lands through PRs to the project repository’s `main`; future published design
-artifacts will version independently from the specification, SDKs, Elements,
-Web, `ob`, and project cohorts.
+artifacts will version independently from the specification, SDKs, Web and
+`ob`.
 
 ## Source consolidation
 
