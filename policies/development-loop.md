@@ -36,4 +36,5 @@ policy neither adds release automation nor changes integration branches.
 
 A new project-wide coordinator or cohort requires a concrete need and a
 separate design decision. Never infer release readiness from ordinary
-component CI.
+component CI; the [end-to-end adoption loop](adoption-loop.md) tests a
+release claim across the components together.
