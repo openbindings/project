@@ -31,13 +31,13 @@ not to how a command renders its results.
 ### Operation Graph is a binding specification, not a second normative layer
 
 Ruled by Matt, 2026-08-13. Earlier diagrams drew Operation Graph as a second
-normative specification beside the core. That elevation was wrong and is
+normative specification beside OpenBindings. That elevation was wrong and is
 retired.
 
 Operation Graph is normative within its own identifier exactly as every family
 is. It is distinctive only in that it defines its own artifact and lives inside
-an OBI. Core §6 permits any binding specification both choices, and both are
-available to third parties at equal standing. No OBI ever needs it.
+an OBI. OpenBindings §6 allows every binding specification to make either choice.
+Third-party specifications have the same standing. No OBI ever needs it.
 
 Surfaces must not imply it is integral: the web navigation folds it into the
 binding-specifications group, and the authority-layering page states the
