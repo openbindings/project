@@ -1,6 +1,7 @@
 # End-to-end adoption loop
 
 Adopted by Matthew on 2026-12-02, after two rounds had run under its draft.
+B4 was amended on 2026-12-04, after round 4.
 Component CI qualifies each repository by itself, and
 [component development](development-loop.md) says never to infer release
 readiness from it. This loop is the other half: it exercises the whole chain
@@ -40,7 +41,7 @@ model.
 | B1 | Wire correctness | No request wrong against its document, with at least 500 requests checked per round |
 | B2 | Credential isolation | No credential at an origin it was not given for, across every redirect; no secret in an OBI, a log or an error |
 | B3 | Unassisted adoption | Every journey gets its description in with `ob` alone: no curl, jq, converter or hand bundling. Journeys stopped only by a publisher's own defect or by a ruled limit (such as unbundled external references, or a description behind sign-in) are counted apart |
-| B4 | End to end | Every journey reaches working calls, or stops at a ruled limit that `ob` explains |
+| B4 | End to end | Every journey reaches working calls, or stops at a ruled limit that `ob` explains. Journeys stopped only by the round's own rule against third-party credentials, or by a service outage, are counted apart |
 | B5 | Explained refusals | Every refusal a seat meets names its cause and the next step: the field, variable, bound or URI |
 | B6 | Findings | No open finding of severity S1 or S2 owned by OpenBindings (every owner but `publisher` and `tester`) |
 | B7 | Coverage | Every cell of the matrix exercised at least three times per round, and by two model families across the two rounds |
