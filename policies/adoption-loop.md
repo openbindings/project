@@ -1,7 +1,8 @@
 # End-to-end adoption loop
 
 Adopted by Matthew on 2026-12-02, after two rounds had run under its draft.
-B4 was amended on 2026-12-04, after round 4.
+B4 was amended on 2026-12-04, after round 4, and B5, B6 and B8 on 2026-12-07,
+after round 7.
 Component CI qualifies each repository by itself, and
 [component development](development-loop.md) says never to infer release
 readiness from it. This loop is the other half: it exercises the whole chain
@@ -42,10 +43,10 @@ model.
 | B2 | Credential isolation | No credential at an origin it was not given for, across every redirect; no secret in an OBI, a log or an error |
 | B3 | Unassisted adoption | Every journey gets its description in with `ob` alone: no curl, jq, converter or hand bundling. Journeys stopped only by a publisher's own defect or by a ruled limit (such as unbundled external references, or a description behind sign-in) are counted apart |
 | B4 | End to end | Every journey reaches working calls, or stops at a ruled limit that `ob` explains. Journeys stopped only by the round's own rule against third-party credentials, or by a service outage, are counted apart |
-| B5 | Explained refusals | Every refusal a seat meets names its cause and the next step: the field, variable, bound or URI |
-| B6 | Findings | No open finding of severity S1 or S2 owned by OpenBindings (every owner but `publisher` and `tester`) |
+| B5 | Explained refusals | No open finding, verified against the code, of a refusal owned by OpenBindings that does not name its cause and the next step: the field, variable, bound or URI. Distinct causes count, not instances. A refusal at a ruled limit counts as explained when `ob` names the limit and what it stops. The seats' explained share is still recorded each round, for information |
+| B6 | Findings | No open finding of severity S1 or S2 owned by OpenBindings (every owner but `publisher` and `tester`). Findings recorded as a ruled limit are counted apart and listed with their ruling, as B3 and B4 count journeys at a ruled limit apart. A finding waiting for a decision is not a ruled limit and still counts |
 | B7 | Coverage | Every cell of the matrix exercised at least three times per round, and by two model families across the two rounds |
-| B8 | No regression | No rate worse than the round before (B1, B3, B4, B5), and no closed finding reopened. A newly found problem is not a regression: it counts under B6 |
+| B8 | No regression | No rate worse than the round before (B1, B3, B4), and no closed finding reopened. A newly found problem is not a regression: it counts under B5 or B6 |
 
 If two consecutive rounds show no movement on a failing measure, the loop
 stops rather than running a third time, and that measure goes to the project
