@@ -1,6 +1,6 @@
 {
   "format": "openbindings.design-loop@1",
-  "updated": "2026-08-08",
+  "updated": "2026-12-23",
   "activeSlice": "verbal-identity",
   "consumers": {
     "web": {
@@ -167,6 +167,30 @@
         "workbench": "not_started",
         "oauth": "not_started",
         "cli": "not_started"
+      }
+    },
+    "concept-illustrations": {
+      "title": "Illustrating operations, bindings and dependencies",
+      "status": "migration",
+      "record": "docs/slices/concept-illustrations.md",
+      "evidence": [
+        "docs/evidence/2026-12-23-concept-illustrations.md",
+        "docs/evidence/concept-illustrations/available.png",
+        "docs/evidence/concept-illustrations/connected.png",
+        "docs/evidence/concept-illustrations/iris.png",
+        "docs/evidence/concept-illustrations/mismatch.png"
+      ],
+      "canonical": [
+        "brand/concept-illustrations.md",
+        "specimens/concepts.svg",
+        "specimens/dependency-states.svg"
+      ],
+      "adoption": {
+        "web": "migrating",
+        "elements": "out_of_scope",
+        "workbench": "out_of_scope",
+        "oauth": "out_of_scope",
+        "cli": "out_of_scope"
       }
     }
   }

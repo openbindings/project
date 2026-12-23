@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" width="960" height="220" role="img" aria-labelledby="title desc">
+<title id="title">Operation, Binding, Dependency</title>
+<desc id="desc">A steady dot, a stack of overlapping outlines and a dashed opening beside the dot.</desc>
+<style>
+  .paper { fill: #f6f6f5 }
+  .ink { stroke: #111 }
+  text, .core { fill: #111; stroke: none }
+  text { font-family: Inter, Helvetica, Arial, sans-serif; text-anchor: middle }
+</style>
+<defs><path id="outline" d="M-12 -93Q0 -100 12 -93L75 -57Q87 -50 87 -36V36Q87 50 75 57L12 93Q0 100 -12 93L-75 57Q-87 50 -87 36V-36Q-87 -50 -75 -57Z"/></defs>
+<rect class="paper" width="960" height="220" rx="14"/>
+<g class="ink" fill="none">
+<g transform="translate(160 75)">
+<use href="#outline" transform=" scale(0.4)" stroke-width="5.00" />
+<use href="#outline" transform=" scale(0.31)" stroke-width="5.00" />
+<circle r="5" stroke="none" class="core"/>
+<text x="0" y="72" font-size="23" font-weight="600">Operation</text>
+<text x="0" y="103" font-size="17" font-weight="400">What can I ask for?</text>
+</g>
+<g transform="translate(480 75)">
+<use href="#outline" transform="translate(-21 0) rotate(0.00) scale(0.34)" stroke-width="4.71" />
+<use href="#outline" transform="translate(-15 0) rotate(6.29) scale(0.34)" stroke-width="4.71" />
+<use href="#outline" transform="translate(-9 0) rotate(12.57) scale(0.34)" stroke-width="4.71" />
+<use href="#outline" transform="translate(-3 0) rotate(18.86) scale(0.34)" stroke-width="4.71" />
+<use href="#outline" transform="translate(3 0) rotate(25.14) scale(0.34)" stroke-width="4.71" />
+<use href="#outline" transform="translate(9 0) rotate(31.43) scale(0.34)" stroke-width="4.71" />
+<use href="#outline" transform="translate(15 0) rotate(37.71) scale(0.34)" stroke-width="4.71" />
+<use href="#outline" transform="translate(21 0) rotate(44.00) scale(0.34)" stroke-width="4.71" />
+<text x="0" y="72" font-size="23" font-weight="600">Binding</text>
+<text x="0" y="103" font-size="17" font-weight="400">How can I call it?</text>
+</g>
+<g transform="translate(800 75)">
+<g transform="translate(-24 0)">
+<use href="#outline" transform=" scale(0.33)" stroke-width="6.06" />
+<circle r="5" stroke="none" class="core"/>
+</g>
+<use href="#outline" transform="translate(26 0) scale(0.33)" stroke-width="5.76" class="paper" stroke-dasharray="12 12"/>
+<text x="0" y="72" font-size="23" font-weight="600">Dependency</text>
+<text x="0" y="103" font-size="17" font-weight="400">What does my software need?</text>
+</g>
+</g>
+</svg>
