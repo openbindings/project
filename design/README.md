@@ -18,6 +18,15 @@ This work is tooling and product guidance. It is not part of the OpenBindings
 specification and creates no conformance requirement for third-party
 implementations.
 
+## Concept illustrations
+
+The [illustration guide](brand/concept-illustrations.md) shows how a central
+dot, layered outlines and an open dashed shape distinguish operations,
+bindings and dependencies. It includes the iris, connection states, motion
+and accessible alternatives.
+
+![Operation, binding and dependency illustrations](specimens/concepts.svg)
+
 ## Authority
 
 This repository owns:
@@ -60,7 +69,7 @@ Official consumers adopt this system without surrendering their native
 authority:
 
 - Elements maps shared decisions into its public `--ob-*` component contract.
-- Web applies the official theme to its Svelte publication and teaching
+- Web applies the official theme to its publication and teaching
   surfaces.
 - `ob start` applies the theme to its workbench and authorization pages.
 - The terminal CLI adapts semantic roles to terminal capabilities and respects

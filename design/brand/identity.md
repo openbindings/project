@@ -19,6 +19,11 @@ The repository's [identity specimen](../specimens/identity.html) renders the
 canonical source at the supported interface and favicon sizes on light and
 dark surfaces.
 
+The [concept illustrations](concept-illustrations.md) use related geometry
+to teach operations, bindings and dependencies. Their contours may change
+shape and move independently. The identity glyph keeps its five original
+paths.
+
 ## Use
 
 - Render the glyph in one color. Use the surrounding surface's primary text
