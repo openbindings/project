@@ -84,7 +84,7 @@
     </style>
   </head>
   <body>
-    <h1>OpenBindings glyph · identity revision 1</h1>
+    <h1>OpenBindings Lift · identity revision 2</h1>
     <main class="grid">
       <section class="panel panel--light" aria-label="Light surface">
         <div class="row" data-specimens></div>
@@ -101,9 +101,10 @@
     </template>
     <script type="module">
       const sizes = [16, 20, 24, 32, 48, 96];
-      const glyph = await fetch("../assets/openbindings-glyph.svg").then((response) =>
-        response.text(),
-      );
+      const load = async name => (await fetch(`../assets/${name}.svg`)).text();
+      const display = await load("openbindings-glyph");
+      const compact = await load("openbindings-glyph-small");
+      let serial = 0;
       const template = document.querySelector("#specimen");
 
       for (const row of document.querySelectorAll("[data-specimens]")) {
@@ -111,7 +112,8 @@
           const fragment = template.content.cloneNode(true);
           const mark = fragment.querySelector(".mark");
           mark.style.setProperty("--size", `${size}px`);
-          mark.innerHTML = glyph;
+          const glyph = size <= 32 ? compact : display;
+          mark.innerHTML = glyph.replaceAll(/ob-lift-\w+-cut/g, `lift-${++serial}`);
           fragment.querySelector("figcaption").textContent = `${size}px`;
           row.append(fragment);
         }

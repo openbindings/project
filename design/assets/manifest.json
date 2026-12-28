@@ -1,23 +1,36 @@
 {
   "format": "openbindings.design-assets@1",
-  "identityRevision": 1,
+  "identityRevision": 2,
   "license": "Apache-2.0",
   "canonical": "assets/openbindings-glyph.svg",
   "variants": {
     "inline": {
       "path": "assets/generated/openbindings-glyph.svg",
-      "purpose": "Inline, masked, or embedded use controlled by currentColor",
+      "purpose": "Display above 32 px and source for the three concept icons",
       "consumers": [
-        "openbindings/ob authorization pages"
+        "openbindings/web"
+      ]
+    },
+    "small": {
+      "path": "assets/generated/openbindings-glyph-small.svg",
+      "purpose": "Compact inline or masked use up to 32 px",
+      "consumers": [
+        "openbindings/web"
       ]
     },
     "favicon": {
       "path": "assets/generated/favicon.svg",
-      "purpose": "Standalone browser icon that follows the operating-system color scheme",
+      "purpose": "Small glyph with automatic light and dark colors",
       "consumers": [
-        "openbindings/web",
-        "openbindings/elements ob-start-workbench"
+        "openbindings/web"
       ]
     }
+  },
+  "name": "Lift",
+  "small": "assets/openbindings-glyph-small.svg",
+  "concepts": {
+    "operation": "assets/generated/operation.svg",
+    "binding": "assets/generated/binding.svg",
+    "dependency": "assets/generated/dependency.svg"
   }
 }

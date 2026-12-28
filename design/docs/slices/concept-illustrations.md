@@ -11,12 +11,29 @@ which part can change and which capability the consumer needs. The
 [connection states](../../specimens/dependency-states.svg) are the reference.
 
 This is an official editorial expression. The [identity](../../brand/identity.md)
-owns the five-path glyph. The [foundations](../../experience/foundations.md)
+owns Lift and its three named layers. The [foundations](../../experience/foundations.md)
 supply the motion, contrast and focus expectations. Spec owns document
 semantics, and Web owns the interaction and deployment. This slice does
 not change the active verbal-identity work, any public token or a component API.
 
-## Evidence and decisions
+## Offset homepage hero
+
+[Offset](../../brand/concept-illustrations.md#offset-homepage-hero) replaces
+the iris. Each labeled outline is one binding. Keeping the operation still
+and letting just one outline close the dashed perimeter shows the host’s
+choice. The standalone symbols and project board retain their own roles.
+
+[Local review of the open and satisfied states](../evidence/2026-12-28-offset.md)
+
+## Revision 2
+
+[Local review and screenshots](../evidence/2026-12-28-lift.md)
+
+[Decision 0005](../decisions/0005-lift.md) adopts the single-symbol row.
+Web uses the original layer paths in its static row and the interactive board.
+The earlier evidence below documents the first illustration system.
+
+## Initial evidence and decisions
 
 | Source at inventory | Observation | Decision |
 | --- | --- | --- |
@@ -34,12 +51,15 @@ unchanged. Future surfaces can adapt the guide when teaching these concepts.
 
 - Read the three marks in a still frame and distinguish a candidate from a
   connection without color.
+- Preview HTTP, gRPC and CLI in turn. Each continuous line should coincide
+  with the dashed perimeter, and the operation should remain still. Clear
+  the preview and confirm that the dashed line returns.
 - Connect either service with the keyboard. Create a task. Switch providers
   and confirm that the displayed operation and dependency stay unchanged.
 - Change the engineering ID type while Design is selected and again while
   Engineering is selected. The first selection survives. The second becomes
   unsatisfied. Restoring a match leaves selection open.
-- Keep the dot, callouts and code readable with reduced motion or scripting
+- Keep the solid operation, callouts and code readable with reduced motion or scripting
   disabled. Reflow the board and providers on small screens.
 - Review [staging evidence](../evidence/2026-12-23-concept-illustrations.md)
   before recording adoption on a released surface.

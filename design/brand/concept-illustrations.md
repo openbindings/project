@@ -1,48 +1,63 @@
 # Illustrating operations, bindings and dependencies
 
-Use these forms when explaining OpenBindings. Each answers a question a
-reader can ask about a piece of software. Keep the forms recognizable when
-the labels, examples, layout or motion change.
+## One symbol per concept
 
-![An operation has a solid central dot. A binding layers overlapping outlines. A dependency pairs an operation with an empty dashed outline.](../specimens/concepts.svg)
+Use one rounded hexagon for each concept in a row or glossary. The three
+symbols are the layers of [Lift](identity.md), shown separately at equal size
+with the same outer bounds and corner radius. Overlay them and the edges line
+up. Always keep the label visible.
 
-## Start with the operation
+![Operation shown as a solid hexagon, binding as a continuous outline and dependency as a perforated outline.](../specimens/concepts.svg)
 
-**What can I ask for?** Draw a solid dot at the center of a closed, rounded
-hexagonal outline. Keep the dot stationary when the implementation changes.
-A second inset contour can reinforce the silhouette at larger sizes.
+- **Operation · What can I ask for?** The [solid hexagon](../assets/generated/operation.svg)
+  represents the capability. Keep it stationary when the provider changes.
+- **Binding · How can I call it?** The [continuous outline](../assets/generated/binding.svg)
+  describes a realization of the operation through a source.
+- **Dependency · What does my software need?** The [perforated outline](../assets/generated/dependency.svg)
+  leaves room for a provider. Use the binding’s path and weight with 18
+  evenly spaced dashes. The interruption distinguishes the need from its
+  fulfillment. Keep the interior empty in the standalone symbol.
 
-For a project board, label the operation `tasks.create`. Show the contract
-once beside the operation, for example **Text title → Text ID**. A reader
-should be able to point to that same dot before and after a provider switch.
-The dot carries the identity of the operation. Reserve checkmarks for the
-result of a check.
+## Show relationships in context
 
-## Layer the binding
+### Offset homepage hero
 
-**How can I call it?** Repeat the rounded outline with small changes in
-position and angle. Let the contours cross while leaving enough space to
-follow individual strokes. In a connection diagram, carry the same idea
-along a curve as a group of fine lines that cross and open out again.
+Offset shows how the same operation can meet a consumer’s need through
+different bindings. Start with the three paths from Lift, before any
+translation or clipping. Keep the concept row below the hero at one symbol
+per concept.
 
-One binding describes a realization of an operation through a source.
-A layered drawing can represent **one** binding. Use labels or separate
-endpoints to count actual bindings. On the homepage the iris uses 30
-contours and three illustrative callouts, HTTP, gRPC and CLI. The density
-is an optical choice. At smaller sizes remove contours before making the
-lines too faint to read.
+| Open dependency | Satisfied via gRPC |
+| --- | --- |
+| ![Three continuous outlines around one solid operation inside a dashed perimeter.](../docs/evidence/offset/open.png) | ![The gRPC outline fits the perimeter exactly. HTTP and CLI recede and the operation stays fixed.](../docs/evidence/offset/satisfied.png) |
 
-The [five-path identity glyph](identity.md) remains the official mark.
-Construct illustrations from their own geometry. Keep the identity asset
-intact wherever it identifies the project.
+- **Open.** Center one solid operation. Fan exactly three continuous
+  outlines around it. Label them HTTP, gRPC and CLI, with a leader to each
+  outline. Enclose them in one stationary, 18-dash dependency. The three
+  bindings are alternatives. Their presence alone leaves the need open.
+- **Preview.** Hover over a line or label, focus its label or tap it.
+  Hold the fan still. Rotate and expand that binding until it follows the
+  dependency’s exact path. Fade the other two bindings and their leaders.
+  Replace the dashes with the continuous line and announce *Satisfied via
+  gRPC* (or the selected alternative) when the two paths coincide.
+- **Release.** Moving away, leaving keyboard focus, tapping the same
+  binding again or pressing Escape restores the open view. Switching
+  bindings starts from the current positions. Keep the operation and the
+  three labels stationary throughout.
 
-## Leave the dependency open
+The interaction previews a host choosing one suitable binding. The
+dependency still exists after selection. It names the operation and
+leaves the choice of realization to the host. This example assumes all
+three choices are suitable. It makes no call and leaves the project board
+unchanged.
 
-**What does my software need?** Pair the operation with a second, empty
-outline drawn in short dashes. The interruption belongs to the consumer’s
-need. Use a clear gap or overlap between the two shapes so the open outline
-can still be traced. In a live example the empty outline can stand alone
-beside the operation name and contract.
+### Project board
+
+On a project board, label the operation `tasks.create` and show its contract
+once, for example **Text title → Text ID**. Leave the dashed outline empty
+until a provider is selected. Then close the line and place a smaller solid
+operation inside it, about 40% of the outer height. Reserve checkmarks for
+the result of a check.
 
 The consumer declares a dependency and refers to the operation. A host
 can connect a suitable provider. Leave the declaration visible through
@@ -56,7 +71,7 @@ every state, including after the host has satisfied it.
   central outline stays empty until the host makes a selection. Label the
   need *Unsatisfied* and keep only the dependent action unavailable.
 - **Connected.** Draw the selected path as layered strokes, close the
-  outline around the dot and label the need *Satisfied*. Existing cards
+  outline around the operation and label the need *Satisfied*. Existing cards
   stay where they are. The board can now add a task.
 - **Mismatch.** Withdraw the affected path and replace its check with a
   cross. Name the incompatible value beside it. If another provider was
@@ -82,9 +97,14 @@ A schema check alone cannot establish behavior, permission or availability.
 
 ## Motion and access
 
-- Keep the dot and labels still as the iris turns. Use a slow, reversible
-  change in the spacing and angle of the contours. Keep the pause control
-  clear of callouts and stop background motion offscreen.
+- In Offset, vary the spacing and rotation of the three bindings on a
+  ten-second loop. Allow about 740 ms to align and 490 ms to return.
+  Pause stops the loop while keeping previews available. Stop background
+  motion offscreen and preserve the pause setting after a preview.
+- Keep targets at the resting outlines while they expand. Give each
+  protocol a visible focus indicator and an accessible button name.
+  Provide a complete open illustration with labels when scripting is
+  unavailable. Show interaction hints only when the controls work.
 - Draw a connection from provider to dependency on selection. Only a user
   action that invokes the operation should send a marker out and back. A
   failed check withdraws a path without showing an invocation.

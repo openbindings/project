@@ -4,15 +4,20 @@
 <style>
   .paper { fill: #161616 }
   .ink { stroke: #eeeeee }
-  text, .core { fill: #eeeeee; stroke: none }
+  text { fill: #eeeeee; stroke: none }
   text { font-family: Inter, Helvetica, Arial, sans-serif; text-anchor: middle }
 </style>
-<defs><path id="outline" d="M-12 -93Q0 -100 12 -93L75 -57Q87 -50 87 -36V36Q87 50 75 57L12 93Q0 100 -12 93L-75 57Q-87 50 -87 36V-36Q-87 -50 -75 -57Z"/></defs>
+<defs>
+  <g id="operation" stroke="none"><path data-concept="operation" d="M-12.795517328 -93.071451465A25.591034656 25.591034656 0 0 1 12.795517328 -93.071451465L74.204482672 -57.616968793A25.591034656 25.591034656 0 0 1 87 -35.454482672L87 35.454482672A25.591034656 25.591034656 0 0 1 74.204482672 57.616968793L12.795517328 93.071451465A25.591034656 25.591034656 0 0 1 -12.795517328 93.071451465L-74.204482672 57.616968793A25.591034656 25.591034656 0 0 1 -87 35.454482672L-87 -35.454482672A25.591034656 25.591034656 0 0 1 -74.204482672 -57.616968793Z" fill="currentColor"/></g>
+  <g id="binding" stroke="none"><path data-concept="binding" d="M-11.145517328 -90.213567633A22.291034656 22.291034656 0 0 1 11.145517328 -90.213567633L72.554482672 -54.759084961A22.291034656 22.291034656 0 0 1 83.7 -35.454482672L83.7 35.454482672A22.291034656 22.291034656 0 0 1 72.554482672 54.759084961L11.145517328 90.213567633A22.291034656 22.291034656 0 0 1 -11.145517328 90.213567633L-72.554482672 54.759084961A22.291034656 22.291034656 0 0 1 -83.7 35.454482672L-83.7 -35.454482672A22.291034656 22.291034656 0 0 1 -72.554482672 -54.759084961Z" fill="none" stroke="currentColor" stroke-width="6.6"/></g>
+  <g id="dependency" stroke="none"><path data-concept="dependency" d="M-11.145517328 -90.213567633A22.291034656 22.291034656 0 0 1 11.145517328 -90.213567633L72.554482672 -54.759084961A22.291034656 22.291034656 0 0 1 83.7 -35.454482672L83.7 35.454482672A22.291034656 22.291034656 0 0 1 72.554482672 54.759084961L11.145517328 90.213567633A22.291034656 22.291034656 0 0 1 -11.145517328 90.213567633L-72.554482672 54.759084961A22.291034656 22.291034656 0 0 1 -83.7 35.454482672L-83.7 -35.454482672A22.291034656 22.291034656 0 0 1 -72.554482672 -54.759084961Z" fill="none" stroke="currentColor" stroke-width="6.6" stroke-dasharray="15.708680375 15.708680375" stroke-dashoffset="-3.817218265" stroke-linecap="butt"/></g>
+</defs>
 <rect class="paper" width="960" height="220" rx="14"/>
-<g class="ink" fill="none">
+<g class="ink" fill="none" color="#eeeeee">
 <g transform="translate(160 75)"><path d="M-72 0H82" stroke-width="1.5" stroke-dasharray="2 6" stroke-linecap="round"/>
 <g transform="translate(-72 0)">
-<use href="#outline" transform=" scale(0.27)" stroke-width="6.85" class="paper" stroke-dasharray="15 15"/>
+<use href="#operation" transform="scale(.27)" color="#161616"/>
+<use href="#dependency" transform="scale(.27)"/>
 </g>
 <g transform="translate(80 0)">
 <circle r="14" class="paper" stroke-width="1.6"/><path d="M-6 0L-1 5L7 -5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -20,16 +25,17 @@
 <text x="0" y="72" font-size="23" font-weight="600">Compatible</text>
 <text x="0" y="103" font-size="17" font-weight="400">Available for selection</text>
 </g>
-<g transform="translate(480 75)"><path d="M-72 -8.100000000000001 C-2 -50 12 48 79 1.9500000000000002"/>
+<g transform="translate(480 75)"><path d="M-72 -8.1 C-2 -50 12 48 79 1.95"/>
 <path d="M-72 -5.4 C-2 -41 12 40 79 1.3"/>
 <path d="M-72 -2.7 C-2 -32 12 32 79 0.65"/>
 <path d="M-72 0 C-2 -23 12 24 79 0"/>
 <path d="M-72 2.7 C-2 -14 12 16 79 -0.65"/>
 <path d="M-72 5.4 C-2 -5 12 8 79 -1.3"/>
-<path d="M-72 8.100000000000001 C-2 4 12 0 79 -1.9500000000000002"/>
+<path d="M-72 8.100000000000001 C-2 4 12 0 79 -1.95"/>
 <g transform="translate(-72 0)">
-<use href="#outline" transform=" scale(0.27)" stroke-width="6.85" class="paper" />
-<circle r="5" stroke="none" class="core"/>
+<use href="#operation" transform="scale(.27)" color="#161616"/>
+<use href="#binding" transform="scale(.27)"/>
+<use href="#operation" transform="scale(.108)"/>
 </g>
 <g transform="translate(80 0)">
 <circle r="14" class="paper" stroke-width="1.6"/><path d="M-6 0L-1 5L7 -5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -39,7 +45,8 @@
 </g>
 <g transform="translate(800 75)">
 <g transform="translate(-72 0)">
-<use href="#outline" transform=" scale(0.27)" stroke-width="6.85" class="paper" stroke-dasharray="15 15"/>
+<use href="#operation" transform="scale(.27)" color="#161616"/>
+<use href="#dependency" transform="scale(.27)"/>
 </g>
 <g transform="translate(80 0)">
 <circle r="14" class="paper" stroke-width="1.6"/><path d="M-4 -4L4 4M-4 4L4 -4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>

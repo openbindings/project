@@ -1,41 +1,37 @@
 # OpenBindings identity
 
 Status: stable
-Identity revision: 1
+Identity revision: 2
 
-## The glyph
+## Lift
 
-The OpenBindings glyph is five overlapping rounded binding outlines. Its
-recognition comes from the nested geometry and the interference pattern
-created by the outlines, not from a fixed brand color.
+The OpenBindings mark puts the solid operation in front. A continuous
+binding and a perforated dependency rise behind it toward the upper right.
+The operation gives the mark its weight, even when the outlines are hard to
+see at favicon size. The three [concept icons](concept-illustrations.md)
+are the individual layers of this mark.
 
-The canonical vector is
-[`assets/openbindings-glyph.svg`](../assets/openbindings-glyph.svg). It uses
-`currentColor` and contains no intrinsic accessible name, theme, or product
-context. Generated variants and their intended consumers are recorded in
-[`assets/manifest.json`](../assets/manifest.json).
-
-The repository's [identity specimen](../specimens/identity.html) renders the
-canonical source at the supported interface and favicon sizes on light and
-dark surfaces.
-
-The [concept illustrations](concept-illustrations.md) use related geometry
-to teach operations, bindings and dependencies. Their contours may change
-shape and move independently. The identity glyph keeps its five original
-paths.
+![Lift](../assets/openbindings-glyph.svg)
 
 ## Use
 
-- Render the glyph in one color. Use the surrounding surface's primary text
-  color unless a semantic context requires another accessible color.
-- Preserve its aspect ratio, view box, five paths, and 30-unit stroke width.
-- Do not fill, rotate, crop, redraw, separate, or independently recolor the
-  nested outlines.
-- Use at least 24 CSS pixels of height in ordinary interface chrome. The
-  generated favicon is the named exception and may render down to 16 pixels.
-- Give a standalone brand placement clear space of at least one quarter of the
-  glyph's rendered width. Compact application chrome and favicons may use their
-  container's established padding instead.
+- Use the [display master](../assets/openbindings-glyph.svg) above 32 CSS
+  pixels. Its binding and 18-dash dependency share a fine stroke.
+- Use the [small master](../assets/openbindings-glyph-small.svg) through
+  32 CSS pixels. It preserves the operation, offset and corner geometry.
+  Heavier outlines, six longer dashes and wider gaps keep the layers distinct.
+  Use at least 24 pixels in interface chrome. The [adaptive favicon](../assets/generated/favicon.svg)
+  can render down to 16 pixels.
+- Preserve the square view box, layer order, angle and transparent gaps.
+  Use one color, usually the surrounding text color. Both masters inherit
+  `currentColor`. When inlining multiple copies, give each clip path a unique
+  ID and update its references.
+- Leave at least a quarter of the mark’s width clear on each side of a
+  standalone placement. Compact chrome and favicons can use their container
+  padding.
+
+Review the [identity specimen](../specimens/identity.html) on light and dark
+surfaces. The [manifest](../assets/manifest.json) lists the exported assets.
 
 ## Compositional freedom
 
@@ -48,8 +44,7 @@ useful craft choices, not identity requirements.
 Typography accompanying the glyph remains live surface expression. Do not
 trace a particular treatment into an asset, designate one specimen as the
 required lockup, or reject a composition merely because it uses a different
-typeface. The canonical glyph—not the adjacent typography—is the stable
-identity asset.
+typeface. The glyph is the stable identity asset.
 
 ## Accessibility
 
@@ -59,14 +54,14 @@ correct semantics depend on its use:
 - When visible “OpenBindings” text appears beside it, treat the glyph as
   decorative with `aria-hidden="true"` or an empty image alternative.
 - When it is the only brand identifier in an interactive control, give the
-  control—not the path geometry—the accessible name “OpenBindings.”
+  control the accessible name “OpenBindings.”
 - A favicon receives its identity from the document title and does not need an
   embedded accessible name.
 
 ## Variants and distribution
 
-Run `npm run generate` after changing the canonical source. The generated
-inline and favicon variants are committed so non-JavaScript and offline
+Run `npm run generate` after changing the masters. The generated
+inline marks, concept icons and favicon are committed so non-JavaScript and offline
 consumers can copy exact bytes. Their provenance header identifies the source
 and identity revision.
 
