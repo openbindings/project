@@ -1,11 +1,11 @@
-# Brand
+# OpenBindings brand
 
 This directory defines the official OpenBindings identity: positioning,
 voice, tone, typography, visual character, and asset usage.
 
 Brand voice is broader than UI microcopy, but it does not override normative
-OpenBindings terminology. Product-content guidance belongs under
-`experience/`; both layers should share one recognizable personality.
+OpenBindings terminology. Product-content guidance belongs in the
+[product experience guide](../experience/README.md). Both guides inform the same voice.
 
 The stable systems are [the OpenBindings identity](identity.md), including the
 canonical nested-binding glyph and its deliberately open composition rules,

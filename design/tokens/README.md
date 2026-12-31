@@ -1,7 +1,7 @@
 # Design tokens
 
 This directory contains stable semantic interface colors and machine material,
-plus candidate open interface-foundation references.
+plus the open references for [interface foundations](../experience/foundations.md).
 
 - [`color.json`](color.json) defines color roles and usage constraints.
 - [`themes/openbindings.json`](themes/openbindings.json) supplies the official
