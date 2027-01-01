@@ -1,17 +1,20 @@
 # OpenBindings project coordination
 
-This repository owns the OpenBindings project's cross-repository coordination
-policy, the catalog of repositories and the refs they integrate on, and the
-project design sources. It does **not** contain normative specification text,
-publish component packages, or require the component repositories to release
-in lockstep.
+Start here when a change crosses repositories. This project records how
+OpenBindings components fit together, which branches accept changes and
+where to find the shared design system.
 
-The normative specification remains in
-[`openbindings/spec`](https://github.com/openbindings/spec). The
-[reference SDK](https://github.com/openbindings/sdk), CLI, shared interfaces
-and website remain independently owned and independently versioned. Project
-design sources live in [`design/`](design/) with separate nonnormative
-authority.
+| What are you changing? | Where to start |
+| --- | --- |
+| The meaning of an interface document | [Specification](https://github.com/openbindings/spec/tree/release/0.2) |
+| A tool, library or shared interface | [Repository map](#repository-map) and [development workflow](policies/development-loop.md) |
+| How a change reaches another component | [Adoption workflow](policies/adoption-loop.md) and [compatibility policy](policies/compatibility-policy.md) |
+| A glyph, color, interaction or piece of product copy | [OpenBindings design](design/README.md) |
+
+For example, a change to the SDK can land before the CLI adopts it.
+The CLI tests the dependency update in its own pull request. Each component
+retains its own release process. Run `npm test` from this directory to check
+project policy and design files together.
 
 ## Semantic authority
 
@@ -38,14 +41,14 @@ the integration ref it names.
 
 | Repository | Role |
 | --- | --- |
-| `openbindings/spec` | Normative OpenBindings specification |
-| `openbindings/interfaces` | Nonnormative shared contracts and profiles |
-| `openbindings/sdk` | Reference SDK: Rust libraries and a TypeScript facade |
-| `openbindings/openapi` | OpenBindings implementation of the SDK roles for OpenAPI |
-| `openbindings/openapi-client` | Standalone OpenAPI client |
-| `openbindings/asyncapi-client` | Standalone AsyncAPI client |
-| `openbindings/ob` | CLI and runtime |
-| `openbindings/web` | Publication and teaching surface |
+| [`openbindings/spec`](https://github.com/openbindings/spec) | Normative OpenBindings specification |
+| [`openbindings/interfaces`](https://github.com/openbindings/interfaces) | Nonnormative shared contracts and profiles |
+| [`openbindings/sdk`](https://github.com/openbindings/sdk) | Reference SDK: Rust libraries and a TypeScript facade |
+| [`openbindings/openapi`](https://github.com/openbindings/openapi) | OpenBindings implementation of the SDK roles for OpenAPI |
+| [`endpin/sightread-openapi`](https://github.com/endpin/sightread-openapi) | Standalone OpenAPI client used by the adapter. The catalog still lists its former location, `openbindings/openapi-client`. |
+| [`openbindings/asyncapi-client`](https://github.com/openbindings/asyncapi-client) | Standalone AsyncAPI client |
+| [`openbindings/ob`](https://github.com/openbindings/ob) | CLI and runtime |
+| `openbindings/web` | Website, guides and versioned reference pages |
 
 Listing a repository does not mean that a user must install every component,
 or that any implementation has normative standing. A third-party
@@ -55,7 +58,7 @@ The Go and TypeScript SDKs and the Go CLI released with OpenBindings 0.1 stay
 available at their `v0.1.0` tags and published packages. They are not
 maintained.
 
-The project-wide design authority sits beside those components:
+The project maintains its design system in this repository.
 
 | Location | Authority |
 | --- | --- |
@@ -85,7 +88,7 @@ end-to-end adoption loop in
 change-impact and compatibility rules in
 [`policies/compatibility-policy.md`](policies/compatibility-policy.md), and
 component releases in [`policies/release-policy.md`](policies/release-policy.md).
-The [design heuristics](policies/decision-heuristics.md) describe how we make
+The [design heuristics](policies/decision-heuristics.md) describe how the project makes
 design decisions across the repositories.
 
 ## Local checks

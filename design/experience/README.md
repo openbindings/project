@@ -1,22 +1,14 @@
-# Product experience
+# OpenBindings product experience
 
-This directory will define cross-surface experience principles and UI-content
-patterns for official OpenBindings products.
+Use these guides when designing a screen, a CLI result or a block of code
+for an OpenBindings product.
 
-Expected subjects include truthful state, message anatomy, action labels,
-errors and recovery, empty/loading/success moments, progressive disclosure,
-keyboard and assistive-technology expectations, motion, density, and
-modality-specific guidance for editorial, workbench, OAuth, and terminal
-surfaces.
+- [Interface foundations](foundations.md) covers shared requirements and
+  the visual choices each surface can make.
+- [Machine material and syntax](machine-material.md) explains how to present
+  JSON, YAML, commands and identifiers. Use it when color carries meaning
+  inside a code example.
 
-The goal is family resemblance and shared behavior, not pixel or sentence
-identity across unlike media.
-
-Current guidance:
-
-- [Interface foundations](foundations.md) separates candidate behavioral
-  requirements from deliberately open visual references and expression
-  profiles.
-- [Machine material and syntax](machine-material.md) defines the stable
-  palette, role hierarchy, renderer boundary, and serialization boundary for
-  computer-authored material shown to people.
+Start with the guidance, then use the [design tokens](../tokens/README.md)
+for implementation. The [brand guide](../brand/README.md) covers identity
+and language. Run `npm test` from `design/` after changing the system.

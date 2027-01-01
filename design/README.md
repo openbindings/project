@@ -2,7 +2,7 @@
 
 OpenBindings Design is the nonnormative, project-wide authority for the
 official OpenBindings brand and product experience. It exists so the website,
-Elements, the `ob` terminal experience, the embedded workbench, authorization
+the `ob` terminal experience, the embedded workbench, authorization
 pages, and project assets can feel like parts of one system without forcing
 those surfaces into one implementation.
 
@@ -44,7 +44,7 @@ It does not own:
 
 - normative terminology or document semantics (`openbindings/spec`);
 - published interface contracts (`openbindings/interfaces`);
-- component APIs and behavior (`openbindings/elements`);
+- component APIs and behavior, including the archived `openbindings/elements` library;
 - website information architecture, teaching, or deployment
   (`openbindings/web`);
 - CLI commands, machine output, or runtime behavior (`openbindings/ob`);
@@ -70,10 +70,10 @@ scripts/      repository validation and generation tooling
 Official consumers adopt this system without surrendering their native
 authority:
 
-- Elements maps shared decisions into its public `--ob-*` component contract.
+- The archived Elements library mapped shared decisions into its public `--ob-*` component contract.
 - Web applies the official theme to its publication and teaching
   surfaces.
-- `ob start` applies the theme to its workbench and authorization pages.
+- The 0.1 CLI applied the theme to the `ob start` workbench and authorization pages.
 - The terminal CLI adapts semantic roles to terminal capabilities and respects
   `NO_COLOR`; it does not attempt to reproduce CSS.
 
@@ -109,7 +109,7 @@ authority is not.
 
 ## Development
 
-The repository currently has no runtime dependencies:
+Run these commands from `design/`. The design checks have no runtime dependencies.
 
 ```sh
 npm test
