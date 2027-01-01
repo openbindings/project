@@ -7,8 +7,9 @@ pages, and project assets can feel like parts of one system without forcing
 those surfaces into one implementation.
 
 **Status: active in [project/design](https://github.com/openbindings/project/tree/main/design).** The design authority and ownership model are established,
-and the identity, official color theme, interface foundations, and
-machine-material systems are stable and adopted. A canonical tagline and
+and the official color theme, interface foundations, and machine-material
+systems are stable and adopted. [Lift](brand/identity.md) is the revision 2
+glyph. Web is the first surface migrating to it. A canonical tagline and
 explanatory descriptor are accepted and migrating through official surfaces.
 Broader brand guidance and public packages are still being reviewed through
 focused design slices. Existing consumer files remain authoritative until an
@@ -20,10 +21,11 @@ implementations.
 
 ## Concept illustrations
 
-The [illustration guide](brand/concept-illustrations.md) shows how a central
-dot, layered outlines and an open dashed shape distinguish operations,
-bindings and dependencies. It includes the iris, connection states, motion
-and accessible alternatives.
+The [illustration guide](brand/concept-illustrations.md) shows how Lift separates
+into a solid operation, a continuous binding and a perforated dependency.
+The [Offset hero](brand/concept-illustrations.md#offset-homepage-hero) shows
+how one of three bindings can satisfy a dependency. The guide also covers
+connection states, motion and accessible alternatives.
 
 ![Operation, binding and dependency illustrations](specimens/concepts.svg)
 

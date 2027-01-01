@@ -1,7 +1,22 @@
 # Design slice: identity and canonical assets
 
-Status: verified
+Status: migration
 Tracker key: `identity`
+
+## Revision 2 · Lift
+
+[Local review and screenshots](../evidence/2026-12-28-lift.md)
+
+[Decision 0005](../decisions/0005-lift.md) establishes the [Lift masters and
+exports](../../assets/README.md). Web is migrating its header, favicon,
+social card and teaching illustrations together. Verify generated assets,
+the still homepage and the board transitions in light and dark modes.
+Workbench and OAuth retain revision 1 until separate migrations.
+
+## Revision 1 archive
+
+The inventory, decisions and verification below apply to the 2026-08-07
+adoption of the original glyph.
 
 ## Frame
 

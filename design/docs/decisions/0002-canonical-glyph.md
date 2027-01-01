@@ -1,7 +1,7 @@
 # Decision 0002: Canonical glyph and generated variants
 
 Date: 2026-08-07
-Status: accepted
+Status: geometry superseded by [Decision 0005](0005-lift.md)
 
 ## Context
 

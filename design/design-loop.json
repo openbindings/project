@@ -1,6 +1,6 @@
 {
   "format": "openbindings.design-loop@1",
-  "updated": "2026-12-23",
+  "updated": "2026-12-28",
   "activeSlice": "verbal-identity",
   "consumers": {
     "web": {
@@ -27,24 +27,26 @@
   "slices": {
     "identity": {
       "title": "Identity and canonical assets",
-      "status": "verified",
+      "status": "migration",
       "record": "docs/slices/identity.md",
       "evidence": [
         "docs/evidence/2026-08-07-common-ground.md",
         "docs/evidence/2026-08-07-identity-rendering.md",
-        "docs/evidence/2026-08-07-identity-adoption.md"
+        "docs/evidence/2026-08-07-identity-adoption.md",
+        "docs/evidence/2026-12-28-lift.md"
       ],
       "canonical": [
         "assets/openbindings-glyph.svg",
+        "assets/openbindings-glyph-small.svg",
         "assets/manifest.json",
         "brand/identity.md",
-        "docs/decisions/0002-canonical-glyph.md"
+        "docs/decisions/0005-lift.md"
       ],
       "adoption": {
-        "web": "adopted",
+        "web": "migrating",
         "elements": "out_of_scope",
-        "workbench": "adopted",
-        "oauth": "adopted",
+        "workbench": "not_started",
+        "oauth": "not_started",
         "cli": "out_of_scope"
       }
     },
@@ -178,7 +180,12 @@
         "docs/evidence/concept-illustrations/available.png",
         "docs/evidence/concept-illustrations/connected.png",
         "docs/evidence/concept-illustrations/iris.png",
-        "docs/evidence/concept-illustrations/mismatch.png"
+        "docs/evidence/concept-illustrations/mismatch.png",
+        "docs/evidence/2026-12-28-lift.md",
+        "docs/evidence/2026-12-28-offset.md",
+        "docs/evidence/offset/open.png",
+        "docs/evidence/offset/satisfied.png",
+        "docs/evidence/offset/mobile.png"
       ],
       "canonical": [
         "brand/concept-illustrations.md",
